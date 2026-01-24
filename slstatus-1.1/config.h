@@ -66,6 +66,7 @@ static const char unknown_str[] = "n/a";
  */
 static const struct arg args[] = {
 	/* function format          argument */
+  { alsa_master_vol, "  %s",   NULL},
   { uptime, " ⏻ %s ",           NULL},
   { battery_perc,  " %s%% ",  "BAT1" },
   { datetime, " %s",           "%F %T" },
